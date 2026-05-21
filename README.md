@@ -2,6 +2,13 @@
 
 Maktablar uchun dars tahlil, eslatma va feedback tizimi (Next.js).
 
+## Havolalar
+
+| | Link |
+|---|---|
+| **Sayt (onlayn)** | https://maktab-ochre.vercel.app |
+| **GitHub** | https://github.com/sobirovd506-cmd/maktab-dars-tahlil |
+
 ## Ishga tushirish
 
 ```bash
